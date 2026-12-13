@@ -1,0 +1,647 @@
+{
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\package.json": {
+    "mtime": 1779080245.373127,
+    "ast_hash": "6cd2f3d90a232755294f2850aab4aec1",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\scripts\\convert_books_to_md.py": {
+    "mtime": 1779079139.7009983,
+    "ast_hash": "bf0cae27d932c3876309b49ad94e8d4b",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Alexander_Hamilton.md": {
+    "mtime": 1779079082.2573643,
+    "ast_hash": "181b6fdb9c598ed2eb19b69a78d31f86",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Animal_Spirits.md": {
+    "mtime": 1779079082.2833471,
+    "ast_hash": "ffb84fa7c7cd04e821b0122a1fd717c7",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Automate_The_Boring_Stuff_With_Python.md": {
+    "mtime": 1779079082.2717621,
+    "ast_hash": "286aedf8d7702255183ef8ab95d857cd",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\A_Beautiful_Mind.md": {
+    "mtime": 1779079082.2620256,
+    "ast_hash": "e1f8fad457a83b52995b0ee6e70e8e91",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\A_Brief_History_Of_Time.md": {
+    "mtime": 1779079082.2537816,
+    "ast_hash": "f8539ddef26027ff0e5f9894da6c2c5c",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\A_Tale_of_Two_Cities.md": {
+    "mtime": 1779079082.285156,
+    "ast_hash": "faea53d208a772d2ac31a78042098c84",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\A_Theory_of_Justice.md": {
+    "mtime": 1779079082.3024824,
+    "ast_hash": "04aec2ecb1dad0b46c6fa9c7e255cee3",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\A_World_lit_Only_by_Fire.md": {
+    "mtime": 1779079082.2806299,
+    "ast_hash": "120a6920e8e65a4e6c5be9eeb48061a1",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Barracoon.md": {
+    "mtime": 1779079082.251766,
+    "ast_hash": "671322145cc858e157f171378f02fb3e",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Being_and_Time.md": {
+    "mtime": 1779079082.2806299,
+    "ast_hash": "b9c546978311bad9aab557f07b792da7",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Charlottes_Web.md": {
+    "mtime": 1779079082.3024824,
+    "ast_hash": "78b5dee95ea7cee5fe3a60448e30d683",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\CHURCHILL_-_A_Life.md": {
+    "mtime": 1779079082.2476315,
+    "ast_hash": "f7f68f997d2c5746a038dadf58a71313",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\City_of_Heavenly_Fire.md": {
+    "mtime": 1779079082.2717621,
+    "ast_hash": "fc61aa80223cc8555bb9c11d5ad5c6a0",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Critique_For_Pure_Reason.md": {
+    "mtime": 1779079082.2993512,
+    "ast_hash": "58443b9ba6daa9fae01680a6b76a5ec9",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Da_Vinci_Code.md": {
+    "mtime": 1779079082.2881331,
+    "ast_hash": "e09366660272800efe6f57644312a3a6",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Discovery_of_India.md": {
+    "mtime": 1779079082.2640393,
+    "ast_hash": "c9609da948801a32ee93f0a087ccdf52",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Eat_to_Live.md": {
+    "mtime": 1779079082.3061328,
+    "ast_hash": "7b2882f8106495373bf9ab603b283367",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Ethics.md": {
+    "mtime": 1779079082.2904518,
+    "ast_hash": "29916113a89e4ef75d9b724fa6c24190",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Freakonomics.md": {
+    "mtime": 1779079082.3003495,
+    "ast_hash": "7fc1c0fc6230d0104f02093641111353",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\GunsGermsand_Steel.md": {
+    "mtime": 1779079082.3024824,
+    "ast_hash": "92ac6414e052fcfc28bbda1f31067c12",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Harry_Potter_and_The_Cursed_Child.md": {
+    "mtime": 1779079082.3003495,
+    "ast_hash": "f993eff4d77e82eccd2c7051a9f6cd60",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Harry_Potter_and_The_Deathly_Hallows.md": {
+    "mtime": 1779079082.2563982,
+    "ast_hash": "05381f47eac8b5857df21d9c4487d10e",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Harry_Potter_and_The_Goblet_of_Fire.md": {
+    "mtime": 1779079082.2943642,
+    "ast_hash": "c293abbb50df581ba78487481f6f2fd4",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Harry_Potter_and_The_Half-Blood_Prince.md": {
+    "mtime": 1779079082.2640393,
+    "ast_hash": "d5eeddacf18e1c4d629b15150daad79b",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Harry_Potter_and_The_Order_of_The_Phionex.md": {
+    "mtime": 1779079082.2491317,
+    "ast_hash": "05680f606e1cab89c2be7ccf544576e3",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Harry_Potter_and_The_Philosipher_Stone.md": {
+    "mtime": 1779079082.2924638,
+    "ast_hash": "f6c3bd643548e6364ba15344beec32cb",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Harry_Potter_and_The_Prisioners_of_Askaban.md": {
+    "mtime": 1779079082.285156,
+    "ast_hash": "cd89eee78de6bd58f66b235869b1d419",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\History_Of_20th_Century.md": {
+    "mtime": 1779079082.3024824,
+    "ast_hash": "c6fd0f28e60d1518ad264033a8284d38",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Ikigai.md": {
+    "mtime": 1779079082.2717621,
+    "ast_hash": "5a83b53faabdc3a1dd38f57bc96cd3a1",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Immortals_of_Meluha.md": {
+    "mtime": 1779079082.2973406,
+    "ast_hash": "feb4c55ba11f2907da47fbfbfb1744d3",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\I_Know_Why_The_Cage_Bird_Sings.md": {
+    "mtime": 1779079082.2697515,
+    "ast_hash": "2f14c32c0388c2789b3345ecdcf40216",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Jamacia_Inn.md": {
+    "mtime": 1779079082.2666786,
+    "ast_hash": "49fb31c7754fa8627a697cbad6457c2a",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Kidnapped.md": {
+    "mtime": 1779079082.2581632,
+    "ast_hash": "626eda6ec5adab0183e0b5411cf4216a",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Kite_Runner.md": {
+    "mtime": 1779079082.2864356,
+    "ast_hash": "2b4b15af1eaa38356eec5be6deb56024",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Les_Mis\u00c3\u00a9rables.md": {
+    "mtime": 1779079082.2864356,
+    "ast_hash": "4d3c8c63681032f3b9668f5a25f18fc5",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Loara_Dune.md": {
+    "mtime": 1779079082.2603657,
+    "ast_hash": "e59d0e7cdfe5360ba14b1655124fb17c",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Long_Walk_To_Freedom.md": {
+    "mtime": 1779079082.2820382,
+    "ast_hash": "92c2ac7bdd86e76fdc603a554cfd734a",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Lord_Of_Files.md": {
+    "mtime": 1779079082.2660534,
+    "ast_hash": "31673a5b6d92af0e6389f9a4ff0e5dbf",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Mark_Twain.md": {
+    "mtime": 1779079082.3024824,
+    "ast_hash": "ed4e9134d814790022518e20b8343a62",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Mein_Kampf.md": {
+    "mtime": 1779079082.2548902,
+    "ast_hash": "651c66127af219f6882544326a9dc9a8",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\My_Experiments_with_Truth.md": {
+    "mtime": 1779079082.251153,
+    "ast_hash": "42b42d008274a4a4bbc9a3ac8ff1afc8",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Object_Oriented_Programming_with_C++.md": {
+    "mtime": 1779079082.2833471,
+    "ast_hash": "5b4a307d52e14b076bc62bcdd87f3487",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Over_The_Edge_Of_The_World.md": {
+    "mtime": 1779079082.2739182,
+    "ast_hash": "de87b363d3a802328ccbdfa0e67a8c46",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Python_For_All.md": {
+    "mtime": 1779079082.2684038,
+    "ast_hash": "c516e1b93d97e3c30999ab3fe409755f",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Rich_Dad_Poor_Dad.md": {
+    "mtime": 1779079082.2769463,
+    "ast_hash": "a16c7f8a212a5b8f6f80d970e3191661",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Steve_Jobs.md": {
+    "mtime": 1779079082.2904518,
+    "ast_hash": "f4a9c56797a2cfd0e80b7771455aaefa",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Tell_You_About_Capitalism.md": {
+    "mtime": 1779079082.3069806,
+    "ast_hash": "752064ce57cec2f78a2a6d933c208c90",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\The_Black_Swan.md": {
+    "mtime": 1779079082.2786167,
+    "ast_hash": "4c776835300e79f9e5d38c137274cab0",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\The_Book_Theif.md": {
+    "mtime": 1779079082.251766,
+    "ast_hash": "293e223e30f1a9f67080095903999f9d",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\The_Call_Of_Wild.md": {
+    "mtime": 1779079082.2827153,
+    "ast_hash": "c5454c7a3459f6d3b3bebb95d93c2fe7",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\The_Crusades.md": {
+    "mtime": 1779079082.3069806,
+    "ast_hash": "21a23bc90870f52bab422694920538fa",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\The_Dairy_Of_Young_Girl.md": {
+    "mtime": 1779079082.275935,
+    "ast_hash": "15402332bdd9cf4cb85b9fb3047794f6",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\The_Enigma.md": {
+    "mtime": 1779079082.2620256,
+    "ast_hash": "590de83fdc2f59dcd5b856f83fc705bc",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\The_Fifth_Discipline_-_The_Art.md": {
+    "mtime": 1779079082.2881331,
+    "ast_hash": "083d580bbe3119b8295ea060975c6bb7",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\The_Lord_Of_Wings.md": {
+    "mtime": 1779079082.2581632,
+    "ast_hash": "77bf9cea54cd0caba5aedeb0232d089e",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\The_Photographer's.md": {
+    "mtime": 1779079082.245494,
+    "ast_hash": "493e780dfa22a15682774b1e933e5ec0",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\The_Prince.md": {
+    "mtime": 1779079082.2973406,
+    "ast_hash": "bf283b7f5da02a74e6e5a0e1dae647e5",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\The_Republic.md": {
+    "mtime": 1779079082.275935,
+    "ast_hash": "80451554869e0ec8d3e78152f91a7b97",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\The_Wind_In_Willows.md": {
+    "mtime": 1779079082.2697515,
+    "ast_hash": "dfe29558e891c42cea1c0c7f15dfbc40",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Thinking_Fast_and_Slow.md": {
+    "mtime": 1779079082.3069806,
+    "ast_hash": "58ec0fd86ea0c067d9850365b08dead9",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Thinking_with_type.md": {
+    "mtime": 1779079082.2739182,
+    "ast_hash": "9ac7d0b88e1287469407c6979a6e946b",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Think_and_Grow.md": {
+    "mtime": 1779079082.2697515,
+    "ast_hash": "1b1cf8d8bb6353b6697b6f0acd4f498d",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Treasure_Island.md": {
+    "mtime": 1779079082.2933342,
+    "ast_hash": "b3c48c24184bb7a2059ad021a05f6567",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\War_and_Peace.md": {
+    "mtime": 1779079082.2973406,
+    "ast_hash": "fe271438d0916c0994b2e4e3384087ca",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Who_Will_Cry_When_You_Will_Die.md": {
+    "mtime": 1779079082.295328,
+    "ast_hash": "516b8dea1d6758aa93f0191326b1fa5c",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\bookdata\\Wings_Of_Fire.md": {
+    "mtime": 1779079082.2666786,
+    "ast_hash": "d45eaf1e5cf8016d816919301db9d513",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\1984.md": {
+    "mtime": 1779079082.3699284,
+    "ast_hash": "0fd1b2c739c4358e0c677cfd53b95cd1",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Alexander_Hamilton.md": {
+    "mtime": 1779079082.424096,
+    "ast_hash": "b017fc7f44db99fde55dd6f0238fe7df",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Animal_Spirits.md": {
+    "mtime": 1779079082.3672645,
+    "ast_hash": "e78d8c6a406ef801768a6f12eef2cbad",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Automate_The_Boring_Stuff_With_Python.md": {
+    "mtime": 1779079082.3227663,
+    "ast_hash": "4c2168a207caaba4f8a2a8c41411527d",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\A_Beautiful_Mind.md": {
+    "mtime": 1779079082.383005,
+    "ast_hash": "6937657a8c74bca23b1490d399b69fa7",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\A_Brief_History_Of_Time.md": {
+    "mtime": 1779079082.3327713,
+    "ast_hash": "9956c7d932981a02b730fb63e051dfce",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\A_Tale_of_Two_Cities.md": {
+    "mtime": 1779079082.4276788,
+    "ast_hash": "5a0ca649e8634130b2b283abdf6c6a1b",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\A_Theory_of_Justice.md": {
+    "mtime": 1779079082.3183107,
+    "ast_hash": "d3d2c084289f9f7f3d26464441201ae6",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\A_World_lit_Only_by_Fire.md": {
+    "mtime": 1779079082.3785899,
+    "ast_hash": "ab2bfb70e4ace98978285529c973715b",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Barracoon.md": {
+    "mtime": 1779079082.424096,
+    "ast_hash": "e2ea7d0f58ba0e02f65744b1ae44703a",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Being_and_Time.md": {
+    "mtime": 1779079082.3473394,
+    "ast_hash": "37575204de88419421ae62181ee910a1",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Charlottes_Web.md": {
+    "mtime": 1779079082.345328,
+    "ast_hash": "07a4774e5e6a93e74b22a913b14b2553",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\CHURCHILL_-_A_Life.md": {
+    "mtime": 1779079082.4261093,
+    "ast_hash": "ade14a4efe45fc86faf8ef0dae50f8ce",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\City_of_Heavenly_Fire.md": {
+    "mtime": 1779079082.3207538,
+    "ast_hash": "5dc51b1720e42a42bac9db4befd1b08c",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Critique_For_Pure_Reason.md": {
+    "mtime": 1779079082.3493521,
+    "ast_hash": "9eb9d8a0055de2e8ff58d427f3003574",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Da_Vinci_Code.md": {
+    "mtime": 1779079082.3207538,
+    "ast_hash": "05d610a81581c1919b084bcac32dc5e0",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Discovery_of_India.md": {
+    "mtime": 1779079082.3118446,
+    "ast_hash": "9eb813ec0ddfa4207bc1f3a633043832",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Eat_to_Live.md": {
+    "mtime": 1779079082.3207538,
+    "ast_hash": "10af971b334379ebd18c93506ae465ce",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Ethics.md": {
+    "mtime": 1779079082.353378,
+    "ast_hash": "6c26ca53433ead0de604a9e110743a4a",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Freakonomics.md": {
+    "mtime": 1779079082.365252,
+    "ast_hash": "59ebf950fbef78203f29a9fc7d91fba1",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\GunsGermsand_Steel.md": {
+    "mtime": 1779079082.3776922,
+    "ast_hash": "5fb8f1205e8a812616d02d20197e3a71",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Harry_Potter.md": {
+    "mtime": 1779079082.3739545,
+    "ast_hash": "2947ae242bcc33f68d2e3151c88918a6",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\History_Of_20th_Century.md": {
+    "mtime": 1779079082.3759706,
+    "ast_hash": "81aeac6526fba66fe75933a3ee4331ac",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Ikigai.md": {
+    "mtime": 1779079082.3227663,
+    "ast_hash": "587848c0d6fa1c9a3373eb3fd5942e3b",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Immortals_of_Meluha.md": {
+    "mtime": 1779079082.3327713,
+    "ast_hash": "9bf2e9b7165e505ec52f6223e3cc215d",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\I_Know_Why_The_Cage_Bird_Sings.md": {
+    "mtime": 1779079082.3367953,
+    "ast_hash": "acd25ed1ca6c0650674590b75fdd795d",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Jamacia_Inn.md": {
+    "mtime": 1779079082.3408232,
+    "ast_hash": "8ee9d89b6bba18b9a66059c85c00cec9",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Kidnapped.md": {
+    "mtime": 1779079082.3408232,
+    "ast_hash": "b3961b0d7dda4e1ae23f7bbf92dabb70",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Kite_Runner.md": {
+    "mtime": 1779079082.3739545,
+    "ast_hash": "ab2390f21e7059384404ce0f768cf5e1",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Les_Mis\u00e9rables.md": {
+    "mtime": 1779079082.430595,
+    "ast_hash": "e523155d4ff69ea04d58b3dc33447890",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Loara_Dune.md": {
+    "mtime": 1779079082.3408232,
+    "ast_hash": "95d32ea5572cb06f0113f26bb43f117b",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Long_Walk_To_Freedom.md": {
+    "mtime": 1779079082.355394,
+    "ast_hash": "a9cc32b3afaaaa5e17bdb9be92971edc",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Lord_Of_Files.md": {
+    "mtime": 1779079082.3388102,
+    "ast_hash": "581be6e779c82208a8acf3a93c546560",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Mark_Twain.md": {
+    "mtime": 1779079082.363028,
+    "ast_hash": "58b3809ea8312e2a3e724e9278615465",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Mein_Kampf.md": {
+    "mtime": 1779079082.3640358,
+    "ast_hash": "3fa31a40474e1ccdc83fc40f5a3ba2b6",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\My_Experiments_with_Truth.md": {
+    "mtime": 1779079082.3138568,
+    "ast_hash": "59735e01a97f1349844485d71fcf8eb4",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Object_Oriented_Programming_with_C++.md": {
+    "mtime": 1779079082.3158686,
+    "ast_hash": "8cf1a474b9b086f86613654964723512",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Over_The_Edge_Of_The_World.md": {
+    "mtime": 1779079082.3808382,
+    "ast_hash": "732ee65507483ff555189e03a238b31a",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Python_For_All.md": {
+    "mtime": 1779079082.3227663,
+    "ast_hash": "e01ea2b047478a90eb94c71f9d7671c1",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Rich_Dad_Poor_Dad.md": {
+    "mtime": 1779079082.3276978,
+    "ast_hash": "524cfac5a1e1a69799d3cc8c3bb5593e",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Steve_Jobs.md": {
+    "mtime": 1779079082.3104453,
+    "ast_hash": "49f01ad2f37c2a3c6ac41a24b4c81c44",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Tell_You_About_Capitalism.md": {
+    "mtime": 1779079082.3672645,
+    "ast_hash": "baaf37e49dd13a1e881751112902ad50",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\The_Black_Swan.md": {
+    "mtime": 1779079082.3682666,
+    "ast_hash": "6ea872e75ed15ac5d1b426bded0827ff",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\The_Book_Theif.md": {
+    "mtime": 1779079082.3759706,
+    "ast_hash": "060c22db703c0ae8d96a6b259897f2a6",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\The_Call_Of_Wild.md": {
+    "mtime": 1779079082.3428354,
+    "ast_hash": "43bdfcd8946a4dcccc93da5672ce9238",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\The_Crusades.md": {
+    "mtime": 1779079082.3808382,
+    "ast_hash": "51d466a9f4bb1df9726baf82ff5aee54",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\The_Dairy_Of_Young_Girl.md": {
+    "mtime": 1779079082.3574107,
+    "ast_hash": "e4b5b5f762ca1c312d622509239154a7",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\The_Enigma.md": {
+    "mtime": 1779079082.383005,
+    "ast_hash": "7257158a235a52a7c2a1c5b6168bad72",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\The_Fifth_Discipline_-_The_Art.md": {
+    "mtime": 1779079082.3183107,
+    "ast_hash": "0d0b0464d8afb4aaabc9cabc8eab0c8f",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\The_Lord_Of_Wings.md": {
+    "mtime": 1779079082.3719409,
+    "ast_hash": "a14e9a54abf80025810612d2b7cbe8d0",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\The_Photographer's.md": {
+    "mtime": 1779079082.316407,
+    "ast_hash": "b4154b319306112e5cefee4785e1bfe1",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\The_Prince.md": {
+    "mtime": 1779079082.353378,
+    "ast_hash": "f0446d08ab9ee2e0ab6d74a23f0cbfe2",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\The_Republic.md": {
+    "mtime": 1779079082.3473394,
+    "ast_hash": "0cecc818cd9c140cec06ae613943a7a5",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\The_Wind_In_Willows.md": {
+    "mtime": 1779079082.345328,
+    "ast_hash": "b7459d6f760938e45704f0bc0534f92f",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Thinking_Fast_and_Slow.md": {
+    "mtime": 1779079082.3662658,
+    "ast_hash": "2ff12c4d4d29f332311170fb9becf34b",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Thinking_with_type.md": {
+    "mtime": 1779079082.316407,
+    "ast_hash": "756385119317f174a28ad6e225f5309c",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Think_and_Grow.md": {
+    "mtime": 1779079082.3183107,
+    "ast_hash": "b25acf44da47912fd3b9f69023a2bce1",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Treasure_Island.md": {
+    "mtime": 1779079082.3408232,
+    "ast_hash": "65b27606f871735e7925564518615ef1",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\War_and_Peace.md": {
+    "mtime": 1779079082.3227663,
+    "ast_hash": "b7549ea8e7e0a0e23322534b36e0b507",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Who_Will_Cry_When_You_Will_Die.md": {
+    "mtime": 1779079082.3268623,
+    "ast_hash": "19d8ac67175a9646d3aa226dd95f6ac8",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\fatih\\Desktop\\obsidian-graphify\\deliverables\\Books_data\\Wings_Of_Fire.md": {
+    "mtime": 1779079082.3227663,
+    "ast_hash": "fa350c67807fdb74d9cefcfdbf37301f",
+    "semantic_hash": ""
+  }
+}
